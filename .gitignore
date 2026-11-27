@@ -1,0 +1,32 @@
+# Buddy — buddy-AI PHP marketplace
+
+# Core + install
+app/
+install.php
+
+# Logs
+logs/
+
+# Env
+.env
+.env.*
+
+# OS / editors
+.DS_Store
+*.swp
+*.swo
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Composer / vendor (if ever added)
+vendor/
+composer.lock
+
+# Phantom promo assets
+promo/assets/
+promo/motion.html
+promo/tools/
+promo/README.md

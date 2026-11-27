@@ -1,0 +1,27 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Buddy">
+  <defs>
+    <linearGradient id="buddyMarkBg" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset=".55" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="buddyMarkFace" x1="18" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DFEDFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="19" fill="url(#buddyMarkBg)"/>
+  <path d="M0 41.5c11.5-7 20.5 3 32.5 0S53.5 30 64 35.5V45c0 10.5-8.5 19-19 19H19C8.5 64 0 55.5 0 45v-3.5Z" fill="#FFFFFF" opacity=".14"/>
+  <path d="M32 16.6v-3.4" stroke="#BFDBFE" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="32" cy="9.6" r="3.1" fill="#93C5FD"/>
+  <rect x="9.4" y="27" width="5.4" height="12.4" rx="2.7" fill="#DBEAFE"/>
+  <rect x="49.2" y="27" width="5.4" height="12.4" rx="2.7" fill="#DBEAFE"/>
+  <rect x="13.5" y="16" width="37" height="31.5" rx="12.5" fill="url(#buddyMarkFace)"/>
+  <rect x="18" y="22.5" width="28" height="16.8" rx="8.4" fill="#0F2A6B"/>
+  <circle cx="26.6" cy="30.1" r="2.6" fill="#7DD3FC"/>
+  <circle cx="37.4" cy="30.1" r="2.6" fill="#7DD3FC"/>
+  <path d="M28.2 34.9c1.9 1.9 5.7 1.9 7.6 0" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round"/>
+  <path d="M51.9 37.6c0 4.2-3.4 7.6-7.6 7.6h-2.6" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="39.6" cy="45.2" r="2.4" fill="#93C5FD"/>
+  <circle cx="20.6" cy="39.4" r="1.7" fill="#BFDBFE"/>
+</svg>

@@ -1,0 +1,40 @@
+Options -Indexes
+
+# Old URLs → new folder locations (permanent redirects)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Serving from the web root (XAMPP htdocs). If you deploy into a sub-folder,
+    # change this to that sub-folder, e.g. RewriteBase /buddy/
+    RewriteBase /
+    RewriteRule ^marketplace\.php$ shop/marketplace.php [R=301,L]
+    RewriteRule ^store\.php$ shop/store.php [R=301,L]
+    RewriteRule ^login\.php$ auth/login.php [R=301,L]
+    RewriteRule ^register\.php$ auth/register.php [R=301,L]
+    RewriteRule ^logout\.php$ auth/logout.php [R=301,L]
+    RewriteRule ^webhook\.php$ webhooks/webhook.php [R=301,L]
+    RewriteRule ^paystack-webhook\.php$ webhooks/paystack-webhook.php [R=301,L]
+    RewriteRule ^admin\.php$ admin/index.php [R=301,L]
+    RewriteRule ^dashboard\.php$ user/index.php [R=301,L]
+
+    # The /app directory holds the config core and schema — never web-accessible.
+    RewriteRule ^app(/|$) - [F,L]
+
+    # Clean vanity store URLs: domain.com/shopname → shop/store.php?slug=shopname
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} !^/(admin|user|auth|shop|webhooks|app|logs|partials|assets)/? [NC]
+    RewriteRule ^([a-zA-Z0-9_-]+)/?$ shop/store.php?slug=$1 [L,QSA]
+</IfModule>
+
+<IfModule mod_authz_core.c>
+    <FilesMatch "^(schema\.sql|README\.md|\.gitignore|\.htaccess)$">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+
+<IfModule !mod_authz_core.c>
+    <FilesMatch "^(schema\.sql|README\.md|\.gitignore|\.htaccess)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
